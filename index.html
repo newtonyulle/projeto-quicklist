@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>QuickList | Lista de Compras</title>
+
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <img src="img/logo.svg" alt="QuickList Logo">
+        <h1>quicklist</h1>
+    </header>
+    <!-- Fim do cabeçalho -->
+
+    <main>
+        <div class="title">
+            <h1>Compras da semana</h1>
+        </div>
+        <!-- Formulário de adição de item -->
+        <form>
+            <label for="newItem"></label>
+            <input type="text" id="newItem" name="newItem" placeholder="Adicione um novo item" required />
+
+            <button type="submit">Adicionar item</button>
+        </form>
+
+        <!-- Lista de compras -->
+        <ul class="list">
+
+        </ul>
+
+        <!-- Alerta de remoção -->
+        <div class="alertWarning">
+            <img class="warningIcon" src="img/warning.svg" alt="Warning Icon">
+            <p>O item foi removido da lista</p>
+            <button class="closeAlert" aria-label="Fechar alerta">
+                <img src="img/close.svg" alt="Close Icon">
+            </button>
+        </div>
+
+    </main>
+
+
+</body>
+
+<!-- Javascript -->
+<script src="scripts.js"></script>
+</html>
